@@ -23,6 +23,8 @@ class HomeActivity : AppCompatActivity() {
         val cardAvisos = findViewById<CardView>(R.id.cardAvisos)
         val cardComputo = findViewById<CardView>(R.id.cardComputo)
         val cardBiblioteca = findViewById<CardView>(R.id.cardBiblioteca) // CORREGIDO: Buscamos la tarjeta en el XML (Verifica que este sea su ID)
+        val cardObjetosP = findViewById<CardView>(R.id.cardObjetos)
+        val cardQuejas = findViewById<CardView>(R.id.cardQuejas)
 
         // Acción al presionar la tarjeta de avisos
         cardAvisos.setOnClickListener {
@@ -42,5 +44,18 @@ class HomeActivity : AppCompatActivity() {
             intent.putExtra("NUM_CONTROL", numControl) // CORREGIDO: Usamos 'numControl' que es la variable real
             startActivity(intent)
         }
+
+        // Suponiendo que tu botón o CardView en el XML tiene el ID 'cvObjetosPerdidosAlumno'
+
+
+        cardObjetosP.setOnClickListener {
+            val intent = Intent(this, ObjetosPerdidosAlumnoActivity::class.java)
+            startActivity(intent)
+        }
+        cardQuejas.setOnClickListener {
+            val intent = Intent(this, QuejasAlumnoActivity::class.java)
+            startActivity(intent)
+        }
+
     }
 }

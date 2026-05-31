@@ -15,6 +15,10 @@
         android:theme="@style/Theme.ProyectoU4Alumno"
         tools:targetApi="34">
         <activity
+            android:name=".QuejasAlumnoActivity"/>
+        <activity
+            android:name=".ObjetosPerdidosAlumnoActivity"/>
+        <activity
             android:name=".BibliotecaAlumnoActivity"
             android:exported="false" />
         <activity
