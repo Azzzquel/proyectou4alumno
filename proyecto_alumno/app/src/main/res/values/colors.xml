@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="principal_rojo">#963133</color>
+    <color name="principal_dorado">#D6AC52</color>
+    <color name="principal_blanco">#FFFFFF</color>
+
+    <color name="gris_fondo">#F8F9FA</color>
+    <color name="gris_texto">#4A4A4A</color>
+    <color name="gris_borde">#E0E0E0</color>
+
+    <color name="estado_disponible">#4CAF50</color> <color name="estado_apartada">#FFC107</color>   <color name="estado_ocupada">#F44336</color>    ```
+
+</resources>

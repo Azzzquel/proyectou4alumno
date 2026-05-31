@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gris_fondo">
+
+    <View
+        android:id="@+id/viewHeader"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:background="@color/principal_rojo"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="0dp" />
+
+    <TextView
+        android:id="@+id/tvLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.1"
+        android:text="ITS LERDO"
+        android:textColor="@color/principal_blanco"
+        android:textSize="34sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="20dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp"
+        app:cardBackgroundColor="@color/principal_blanco"
+        app:layout_constraintTop_toBottomOf="@id/tvLogo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="28dp"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:id="@+id/ivLogoInstitucion"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_marginBottom="16dp"
+                android:contentDescription="Logo ITS Lerdo"
+                android:src="@android:drawable/ic_menu_gallery" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:fontFamily="sans-serif-condensed-light"
+                android:text="Portal Estudiantil"
+                android:textColor="@color/principal_rojo"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="TecNM - Campus Lerdo"
+                android:textColor="@color/principal_dorado"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NÚMERO DE CONTROL"
+                android:textColor="@color/gris_texto"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="11sp"
+                android:letterSpacing="0.05"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/etNumControl"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="18dp"
+                android:background="@android:color/transparent"
+                android:fontFamily="sans-serif"
+                android:hint="Ej. 242310169"
+                android:inputType="number"
+                android:maxLength="9"
+                android:paddingStart="4dp"
+                android:textColor="@color/gris_texto"
+                android:textSize="16sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1.5dp"
+                android:background="@color/gris_borde"
+                android:layout_marginTop="-18dp"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CONTRASEÑA INSTITUCIONAL"
+                android:textColor="@color/gris_texto"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="11sp"
+                android:letterSpacing="0.05"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/etContrasena"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:hint="••••••••"
+                android:inputType="textPassword"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif"
+                android:textColor="@color/gris_texto"
+                android:paddingStart="4dp"
+                android:layout_marginBottom="28dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1.5dp"
+                android:background="@color/gris_borde"
+                android:layout_marginTop="-28dp"
+                android:layout_marginBottom="28dp"/>
+
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="INGRESAR"
+                android:textColor="@color/principal_blanco"
+                android:backgroundTint="@color/principal_rojo"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="15sp"
+                android:letterSpacing="0.1"
+                app:cornerRadius="10dp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

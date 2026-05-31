@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gris_fondo">
+
+    <View
+        android:id="@+id/viewHeaderBiblioteca"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@color/principal_rojo"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reserva de Biblioteca por Horas"
+        android:textColor="@color/principal_blanco"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintBottom_toBottomOf="@id/viewHeaderBiblioteca"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/viewHeaderBiblioteca" />
+
+    <LinearLayout
+        android:id="@+id/layoutSelectorHoraBiblio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:background="@color/principal_blanco"
+        app:layout_constraintTop_toBottomOf="@id/viewHeaderBiblioteca">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿A qué hora vas a asistir?:"
+            android:textColor="@color/gris_texto"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginEnd="12dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerHorariosBiblioAlumno"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutLeyendaBiblio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="12dp"
+        app:layout_constraintTop_toBottomOf="@id/layoutSelectorHoraBiblio">
+
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@color/estado_disponible" android:backgroundTint="@color/estado_disponible"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Libre" android:textSize="12sp" android:layout_marginEnd="16dp"/>
+
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@color/estado_apartada" android:backgroundTint="@color/estado_apartada"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Tu Reserva" android:textSize="12sp" android:layout_marginEnd="16dp"/>
+
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@color/estado_ocupada" android:backgroundTint="@color/estado_ocupada"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Ocupada / Reservada" android:textSize="12sp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutLeyendaBiblio">
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:padding="24dp"
+                android:orientation="vertical">
+
+                <GridLayout
+                    android:id="@+id/gridBibliotecaAlumno"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:columnCount="6"
+                    android:rowCount="4"
+                    android:alignmentMode="alignBounds"
+                    android:useDefaultMargins="true"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="⬆ PUERTA DE ENTRADA"
+                    android:textColor="@color/gris_texto"
+                    android:textStyle="bold"
+                    android:gravity="start"
+                    android:layout_marginTop="30dp"
+                    android:paddingStart="10dp"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
